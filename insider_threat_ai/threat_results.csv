@@ -1,0 +1,8 @@
+User_ID,login_time,files_accessed,is_threat,Threat_Prediction
+U001,8,5,0,Normal
+U002,9,6,0,Normal
+U003,10,4,0,Normal
+U004,2,20,1,Normal
+U005,3,25,1,Normal
+U006,11,3,0,Threat
+U007,1,30,1,Threat
